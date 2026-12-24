@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 330" stroke="#e9b979" stroke-width="1.4" fill="none" stroke-linejoin="round">
+<defs>
+<pattern id="mesh" width="10" height="14" patternUnits="userSpaceOnUse"><path d="M5 0L10 7 5 14 0 7Z" stroke-width=".8"/></pattern>
+<pattern id="brick" width="34" height="16" patternUnits="userSpaceOnUse"><path d="M0 0H34M0 8H34M17 0V8M0 8V16" opacity=".35"/></pattern>
+<g id="window"><path d="M0 108V0H46V108Z" fill="#501722"/><path d="M5 101V34Q4 20 23 8Q42 20 41 34V101Z" fill="url(#mesh)"/><path d="M5 43H41M5 48H41M23 48V101M0 104H46M0 5H46" stroke-width="2"/></g>
+<g id="arch"><path d="M0 110V39Q0 15 33 0Q66 15 66 39V110Z" fill="#45101f"/><path d="M6 110V42Q6 19 33 6Q60 19 60 42V110M6 47H60M6 51H60M33 51V110"/><path d="M13 110V58H26V110M40 110V58H53V110"/></g>
+<g id="leaf"><path d="M0 0Q45-41 91 1Q51-25 0 0Z" fill="#d5a165"/><path d="M9-6l16-18M18-9l17-16M30-12l16-14M45-13l17-8M55-12l18-4M63-9l19 1M33-12l15 8M51-12l13 9"/></g>
+</defs>
+<g opacity=".72" transform="translate(239 150)">
+<path d="M0 0Q20 86 3 195H20Q33 90 6 0Z" fill="url(#mesh)"/>
+<use href="#leaf"/><use href="#leaf" transform="rotate(-32)"/><use href="#leaf" transform="rotate(-64) scale(.82)"/><use href="#leaf" transform="rotate(32)"/><use href="#leaf" transform="rotate(60) scale(.79)"/>
+<g transform="scale(-1 1)"><use href="#leaf"/><use href="#leaf" transform="rotate(-38)"/><use href="#leaf" transform="rotate(-70) scale(.8)"/><use href="#leaf" transform="rotate(40)"/></g>
+</g>
+<g transform="translate(-32 26) skewY(7)">
+<path fill="#501522" d="M0 0H216V150H195V330H0Z"/>
+<path d="M0 154H195V330H0Z" fill="url(#brick)"/>
+<path d="M0 0H225L215 11H0M0 6H220M0 15H216V139H0M0 143H215L205 153H0M0 158H195" stroke-width="3"/>
+<g transform="translate(10 23)"><use href="#window"/><use href="#window" x="51"/><use href="#window" x="102"/><use href="#window" x="153"/></g>
+<path d="M0 163H196M0 178H196M0 183H196M14 154L0 181M80 154L67 181M145 154L132 181M201 154L192 181" stroke-width="4"/>
+<use href="#arch" x="37" y="193"/><use href="#arch" x="117" y="193"/>
+</g>
+<path d="M162 220h42v24m-10 12 10-12 10 12-4 21h-12zM194 257h20m-10 0v20m0 0v10"/>
+<path opacity=".7" d="M190 309q40-7 92 0t130 0m-213 8q48-6 104 0t82 0M297 279q31 11 79 0l-14 14h-50Z"/>
+</svg>

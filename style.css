@@ -1,0 +1,96 @@
+@font-face{font-family:Ruqaa;src:url(ruqaa.ttf)}
+:root{--wine:#61192c;--gold:#edc68e;--line:#ac76484f;--paper:#fcf3e0}
+*{box-sizing:border-box}
+body{margin:0;background:radial-gradient(ellipse at top,#fffbed,transparent 65%),var(--paper);color:#3b241c;font:15px Alexandria,Arial,sans-serif}
+button,input{background:none;color:inherit;cursor:pointer;border:0;font:inherit;padding:0}
+button:focus-visible{outline:2px solid #b47e48;outline-offset:-2px}
+header{position:relative;background:radial-gradient(ellipse at center,#82293c,#491021);color:var(--gold);overflow:hidden}
+header:after{content:'';display:block;background:url(trim.svg) center/32px 18px repeat-x;height:26px;border-block:1px solid #d2a467;background-color:#46101d}
+.tools,.heading,nav,.line,.bottom{display:flex;align-items:center;justify-content:space-between}
+.tools,main{width:min(91%,1080px);margin:auto}
+.tools{height:66px;font-size:13px;position:relative;z-index:2}
+.tools button,.heading button,#close{display:flex;align-items:center;justify-content:center;gap:10px;height:44px;min-width:44px}
+svg{width:22px;height:22px;stroke:currentColor;stroke-width:1.7;stroke-linecap:round;fill:none}
+#lang{border:1px solid #dfbe8680;border-radius:50%}
+.mast{position:relative;height:295px;display:grid;place-items:center}
+.mast img{position:absolute;bottom:0;height:100%;max-width:42%;left:0;object-fit:contain;object-position:left bottom;animation:enter .9s}
+.mast img+img{right:0;left:auto;transform:scaleX(-1)}
+.mark{position:relative;text-align:center;align-self:start;animation:arrive .8s}
+.star{font:40px/1 Georgia;animation:turn 1.6s}
+h1,h2,h3{font:normal 48px/1.35 Ruqaa,Georgia;margin:0;color:var(--wine)}
+h1{font-size:100px;line-height:1.23;color:#fff0cc;direction:rtl}
+small{display:block;letter-spacing:6px;font:15px Georgia;letter-spacing:5px;text-indent:5px;margin:14px 0 18px;direction:ltr}
+#tag{font-size:14px;color:#ffe2b8;display:flex;gap:12px;align-items:center;justify-content:center}
+#tag:before,#tag:after{content:'';height:1px;background:#e1b771;width:28px}
+.heading{margin:30px 0 10px;color:var(--wine)}
+.heading button,#close{border-radius:50%;border:1px solid var(--line)}
+nav{position:sticky;top:0;z-index:2;justify-content:start;gap:38px;border-bottom:1px solid var(--line);background:var(--paper)}
+nav button{position:relative;padding:19px 0;color:#694637;font-size:15px}
+nav button:after{content:'';position:absolute;inset:auto 0 -1px;height:3px;background:var(--wine);transform:scaleX(0);transition:.35s}
+nav [aria-pressed=true]{color:var(--wine);font-weight:700}
+nav [aria-pressed=true]:after{transform:scaleX(1)}
+#menu{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:5%;perspective:1200px}
+.dish{display:flex;align-items:center;gap:21px;width:100%;text-align:start;padding:25px 0;border-bottom:1px solid var(--line);animation:page .55s backwards;animation-delay:var(--delay);transform-origin:right}
+.photo{width:30%;aspect-ratio:1;flex:none;border-radius:50% 50% 7px 7px;overflow:hidden;outline:1px solid #ad7645;outline-offset:3px;margin-inline-start:4px}
+.photo img{width:100%;height:100%;object-fit:cover;transition:.7s}
+.dish:hover img{transform:scale(1.1)}
+.text{flex:1}
+.line{gap:9px}
+b{font:normal 31px/1.5 Ruqaa,Georgia;color:var(--wine)}
+.line i{border-bottom:2px dotted #c5a178;flex:1}
+strong{color:var(--wine);font-size:15px;white-space:nowrap}
+.desc,p{display:block;font-size:13px;line-height:1.95;color:#704f3d;margin:8px 0}
+footer{text-align:center;padding:44px 0;color:var(--wine);font:26px/1.4 Ruqaa}
+footer a{color:inherit;font:12px Alexandria}
+dialog{padding:0;border:none;background:var(--paper);width:min(92%,480px);max-height:90dvh;color:inherit;border-radius:9px}
+dialog[open]{animation:arrive .4s}
+dialog::backdrop{background:#220812bf;backdrop-filter:blur(4px)}
+#close{position:absolute;inset-inline-end:14px;top:14px;background:var(--paper);z-index:3;font-size:24px}
+.frame{position:relative;overflow:hidden;height:min(38vh,330px)}
+.frame img{width:100%;height:100%;object-fit:cover}
+.frame:before,.frame:after{position:absolute;content:'';width:51%;height:100%;background:var(--wine) url(house.svg) left bottom/cover;animation:open .8s cubic-bezier(.65,0,.2,1) forwards;left:0}
+.frame:after{left:auto;right:0;--move:102%}
+.pad{padding:24px}
+.pad h3{font-size:37px}
+.pad p{font-size:15px}
+.pad.detail{border-top:6px double #bc8f55}
+.bottom{margin-top:20px}
+.bottom button{background:var(--wine);color:var(--paper);padding:14px 20px;border-radius:5px}
+input{width:80%;border-bottom:1px solid var(--wine);padding:10px 0;cursor:text}
+.pad .dish{padding:14px 0}
+.pad .photo{width:18%}
+.pad .desc{display:none}
+.pad.info{padding-top:66px}
+:lang(en) b{font-size:21px}
+:lang(en) h2{font-size:38px}
+@keyframes page{from{opacity:0;transform:rotateY(24deg)}}
+@keyframes arrive{from{opacity:0;translate:0 15px}}
+@keyframes turn{from{transform:rotate(-90deg)}}
+@keyframes enter{from{opacity:0;translate:0 35px}}
+@keyframes open{to{translate:var(--move,-102%) 0}}
+@media(max-width:880px){
+#menu{grid-template-columns:1fr}
+.mast{height:250px}h1{font-size:80px}
+.photo{max-width:146px}
+}
+@media(max-width:620px){
+.tools{height:56px;font-size:11px}.tools button{height:38px;min-width:38px}
+.mast{height:194px}.mast img{max-width:46%}.star{font-size:26px}
+h1{font-size:clamp(54px,15vw,72px)}
+small{font-size:10px;letter-spacing:3px;margin:10px 0 14px}
+#tag{font-size:10px;gap:5px}#tag:before,#tag:after{width:12px}
+header:after{background-size:24px 14px;height:21px}
+.heading{margin:17px 0 7px}h2{font-size:36px}
+nav{gap:0;justify-content:space-between}
+nav button{font-size:clamp(10px,2.9vw,14px);padding:16px 0}
+.dish{gap:15px;padding:20px 0}
+.photo{width:29%}
+b{font-size:clamp(21px,6vw,30px)}
+.line{gap:6px;flex-wrap:wrap}
+strong{font-size:clamp(11px,3vw,15px)}
+.desc{font-size:12px;line-height:1.8;margin:5px 0}
+:lang(en) b{font-size:17px}
+:lang(en) h2{font-size:29px}
+.pad{padding:19px}
+}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.frame:before,.frame:after{display:none}}
